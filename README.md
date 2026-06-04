@@ -24,6 +24,7 @@ npm install selenium-webdriver
 
 > Instale na raiz do projeto, **não** dentro da pasta `test/`.
 
+
 ## Rodar o teste
 
 ```powershell
