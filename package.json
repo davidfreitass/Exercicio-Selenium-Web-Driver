@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "test": "node test/login.test.js && node test/loginInvalido.test.js && node test/adicionarTarefa.test.js && node test/mostrarOcultar.test.js && node test/selecionarCidade.test.js"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.44.0"
+  }
+}
